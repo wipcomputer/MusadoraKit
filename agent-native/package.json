@@ -1,0 +1,20 @@
+{
+  "name": "wip-music-api",
+  "version": "0.1.0",
+  "description": "Agent-native music middleware — Apple Music + Spotify, one interface",
+  "type": "module",
+  "main": "src/cli.mjs",
+  "bin": {
+    "music": "src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test src/**/*.test.mjs"
+  },
+  "keywords": ["music", "apple-music", "spotify", "agent", "cli", "middleware", "ldm-os"],
+  "author": "WIP.computer",
+  "license": "MIT",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0"
+  }
+}
